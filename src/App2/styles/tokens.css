@@ -1,1 +1,66 @@
-// Design system CSS tokens and variables
+/*
+  Tokens du design system — Gestion Scolaire ERP
+  Source : Foundations définies pas à pas (couleurs, typographie,
+  espacements, ombres, bordures) dans les échanges précédents.
+*/
+
+:root {
+  /* ---- Couleurs ---- */
+  --color-primaire: #2563EB;
+  --color-secondaire: #0F172A;
+  --color-succes: #22C55E;
+  --color-avertissement: #F59E0B;
+  --color-erreur: #EF4444;
+  --color-information: #06B6D4;
+  --color-violet: #8B5CF6;
+
+  --color-fond: #F8FAFC;
+  --color-blanc: #FFFFFF;
+  --color-texte: #1E293B;
+  --color-texte-secondaire: #64748B;
+  --color-bordure: #E2E8F0;
+  --color-bordure-subtle: #F1F5F9;
+
+  /* ---- Typographie ---- */
+  --font-base: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --text-h1: 32px;
+  --text-h2: 24px;
+  --text-h3: 20px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-caption: 12px;
+
+  /* ---- Espacements (grille 8px) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* ---- Rayons de bordure ---- */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+
+  /* ---- Ombres ---- */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 6px rgba(15, 23, 42, 0.05), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 10px 15px rgba(15, 23, 42, 0.07), 0 4px 6px rgba(15, 23, 42, 0.04);
+  --shadow-xl: 0 20px 25px rgba(15, 23, 42, 0.08), 0 8px 10px rgba(15, 23, 42, 0.04);
+  --shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.25);
+
+  /* ---- Layout ---- */
+  --sidebar-width: 260px;
+  --topbar-height: 64px;
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease;
+}

@@ -1,1 +1,0 @@
-// Checkbox component - checkbox input

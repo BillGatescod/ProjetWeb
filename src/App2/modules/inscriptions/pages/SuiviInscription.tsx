@@ -1,1 +1,0 @@
-// Inscription follow-up page
